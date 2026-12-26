@@ -1,5 +1,5 @@
-[![GoDoc](https://godoc.org/github.com/Galaco/studiomodel?status.svg)](https://godoc.org/github.com/Galaco/studiomodel)
-[![Go report card](https://goreportcard.com/badge/github.com/galaco/studiomodel)](https://goreportcard.com/badge/github.com/galaco/studiomodel)
+[![Go Reference](https://pkg.go.dev/badge/github.com/galaco/studiomodel.svg)](https://pkg.go.dev/github.com/galaco/studiomodel)
+[![Go report card](https://goreportcard.com/badge/github.com/galaco/studiomodel)](https://goreportcard.com/report/github.com/galaco/studiomodel)
 [![Tests](https://github.com/Galaco/studiomodel/actions/workflows/test.yml/badge.svg)](https://github.com/Galaco/studiomodel/actions/workflows/test.yml)
 
 # studiomodel
